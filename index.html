@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tea & Coffee</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+  body {
+    background-color: rgb(255, 255, 255);
+  }
+  .navbar {
+    background-color: rgba(102, 10, 10, 0.938);
+  }
+  .navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  .nav-link {
+    font-size: 1.2rem;
+    color: white;
+    font-weight: bold;
+  }
+  .nav-link:hover {
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+  }
+  .nav-link.active {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+  }
+  .nav-link.active:hover {
+    text-decoration: underline;
+    color: rgb(0, 0, 0);
+  }
+  .container {
+    max-width: 1200px;
+    margin: auto;
+  }
+  .img-fluid {
+    max-width: 100%;
+    height: auto;
+  }
+  .rounded {
+    border-radius: 0.5rem;
+  }
+  h1, h2 {
+    color: rgb(102, 10, 10);
+    font-weight: bold;
+  }
+  p {
+    color: rgb(0, 0, 0);
+    font-size: 1.1rem;
+  }
+  .col-md-6 {
+    margin-top :100px;
+  }
+  .img-fluid.rounded {
+    width: 100%;
+    height: auto;
+    margin-top: -175px;
+  }
+  .footer {
+  background-color: rgba(102, 10, 10, 0.938);
+  color: white;
+  padding: 20px 0;
+  margin-top: 50px;
+  width: 100%;
+}
+.footer p {
+  margin: 0;
+}
+.footer a {
+  color: white;
+}
+.footer a:hover {
+  text-decoration: underline;
+}
+  @media (max-width: 768px) {
+    .navbar-brand {
+      font-size: 1.2rem;
+    }
+    .nav-link {
+      font-size: 1rem;
+    }
+@media (min-width: 1200px) {
+  .menu-card img {
+    height: 250px;
+  }
+}
+
+@media (max-width: 1199px) {
+  h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+  p {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 991px) {
+  .col-md-6 {
+    margin-top: 50px;
+  }
+  .img-fluid.rounded {
+    margin-top: 0;
+  }
+  .menu-card img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 767px) {
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+  .nav-link {
+    font-size: 1rem;
+  }
+  h1 {
+    font-size: 1.4rem;
+  }
+  h2 {
+    font-size: 1.2rem;
+  }
+  .menu-card {
+    padding: 15px;
+  }
+  .menu-card img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 575px) {
+  body {
+    padding: 0 10px;
+  }
+  h1 {
+    font-size: 1.2rem;
+  }
+  h2 {
+    font-size: 1rem;
+  }
+  p {
+    font-size: 0.9rem;
+  }
+  .menu-card img {
+    height: 140px;
+  }
+  .price {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+}
+
+    h1 {
+      font-size: 1.5rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+    }
+  }
+  .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.5);
+  }
+   .menu-card {
+    background: rgba(255,255,255,0.95);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  .menu-card:hover {
+    transform: translateY(-5px);
+  }
+  .menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+  .menu-card h5 {
+    font-weight: bold;
+    color: #6F4E37;
+  }
+  .menu-card p {
+    color: #444;
+    font-size: 14px;
+    min-height: 40px;
+  }
+  .price {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 12px;
+    background: #6F4E37;
+    color: white;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  .btn.btn-primary {
+    background: #6F4E37;
+    border: none;
+  }
+  .btn.btn-primary:hover {
+    background: #5a3e2c;
+  }
+
+
+  </style>
+</head>
+<body>
+  <div>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">☕ Tea & Coffee</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navmenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <div class="container mt-5" data-aos="fade-up" data-aos-duration="1000">
+    <center>
+    <h1 style="font-weight: bold;">Welcome to Our Tea & Coffee Shop</h1>
+    <p>Discover the finest selection of teas and coffees from around the world.</p>
+  </center>
+</div>
+<div class="container mt-5" data-aos="fade-up" data-aos-duration="1000">
+  <div class="row">
+    <div class="col-md-6">
+      <h2>Our Specialties</h2>
+      <p>From aromatic teas to rich coffees, we have something for every palate.</p>
+      <p>Enjoy a cozy atmosphere with friends or take a moment for yourself with our carefully curated beverages.</p>
+    </div>
+    <div class="col-md-6" data-aos="fade-left" data-aos-duration="2000">
+      <img src="/Assets/photos/coffee 1.png" alt="Tea and Coffee" class="img-fluid rounded">
+    </div>
+    <div class="container mt-5" data-aos="fade-right" data-aos-duration="1000">
+      <div class="row">
+        <div class="col-md-6">
+          <img src="/Assets/photos/tea 1.png" alt="Tea" class="img-fluid rounded" style="margin-top: -175px;">
+        </div>
+        <div class="col-md-6">
+          <h2>Why Choose Us?</h2>
+          <p>We source our ingredients from the best suppliers to ensure quality and freshness.</p>
+          <p>Our team is passionate about providing you with an exceptional experience every time you visit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div>
+<section class="container py-5">
+  <h2 class="text-center mb-4" data-aos="fade-up">Our Signatures</h2>
+  <div class="row g-4">
+    <div class="col-md-4" data-aos="fade-right">
+      <div class="menu-card">
+        <img src="/Assets/photos/espresso.jpg" alt="Espresso">
+        <h5>Espresso</h5>
+        <p>Rich & strong Italian coffee shot.</p>
+        <span class="price">₹120</span>
+      </div>
+    </div>
+    <div class="col-md-4" data-aos="fade-up">
+      <div class="menu-card">
+        <img src="/Assets/photos/green tea.jpg" alt="Green Tea">
+        <h5>Green Tea</h5>
+        <p>Fresh & soothing herbal blend.</p>
+        <span class="price">₹80</span>
+      </div>
+    </div>
+    <div class="col-md-4" data-aos="fade-left">
+      <div class="menu-card">
+        <img src="/Assets/photos/Cappuccino.jpg" alt="Cappuccino">
+        <h5>Cappuccino</h5>
+        <p>Creamy coffee topped with foam.</p>
+        <span class="price">₹150</span>
+      </div>
+    </div>
+  </div>
+</section>
+<div>
+  <center>
+  <a class="btn btn-primary" href="menu.html">Menu</a>
+  </center>
+</div>
+<footer>
+  <div class="container" style="background-color: rgba(102, 10, 10, 0.938); color: white; padding: 20px; margin-top: 50px;">
+    <p class="text-center mt-4">Follow us on:</p>
+    <div class="text-center">
+      <a href="https://www.facebook.com" target="_blank" class="me-3"><i class="fa-brands fa-facebook-f" style="color: blue;"></i></a>
+      <a href="https://www.instagram.com" target="_blank" class="me-3"><i class="fa-brands fa-instagram" style="color: purple;"></i></a>
+      <a href="https://www.twitter.com" target="_blank"><i class="fa-brands fa-twitter" style="color: skyblue;"></i></a>
+    <p class="text-center">&copy; 2023 Tea & Coffee Shop. All rights reserved.</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1200,
+    once: true
+  });
+</script> 
+</body>
+</html>
